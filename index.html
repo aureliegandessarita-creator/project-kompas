@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kompas.com - Berita Terkini</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5;}
+    header {background:#0047a1; color:#fff; padding:15px 20px; display:flex; justify-content:space-between; align-items:center;}
+    header .logo {font-size:22px; font-weight:bold;}
+    nav {background:#1565c0; color:#fff; padding:10px 20px; display:flex; gap:15px;}
+    nav a {color:#fff; text-decoration:none;}
+    .container {display:flex; max-width:1200px; margin:20px auto; padding:0 20px; gap:20px;}
+    .content {flex:3;}
+    .sidebar {flex:1; background:#fff; border-radius:8px; padding:15px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    .news {background:#fff; border-radius:8px; padding:15px; margin-bottom:20px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    .news img {width:100%; border-radius:8px;}
+    .news h3 {margin:10px 0;}
+    .sidebar h3 {border-bottom:2px solid #0047a1; padding-bottom:5px; margin-bottom:10px;}
+    .sidebar ul {list-style:none; padding:0;}
+    .sidebar ul li {margin-bottom:10px;}
+    .sidebar ul li a {text-decoration:none; color:#0047a1;}
+    footer {background:#0047a1; color:#fff; text-align:center; padding:20px; margin-top:40px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">KOMPAS.com</div>
+  <div class="search"><input type="text" placeholder="Cari berita..."></div>
+</header>
+
+<nav>
+  <a href="#">Nasional</a>
+  <a href="#">Ekonomi</a>
+  <a href="#">Tekno</a>
+  <a href="#">Bola</a>
+  <a href="#">Lifestyle</a>
+</nav>
+
+<div class="container">
+  <!-- KONTEN UTAMA -->
+  <div class="content">
+    <div class="news">
+      <a href="artikel.html" style="text-decoration:none; color:#000;">
+        <img src="https://images.unsplash.com/photo-1522199710521-72d69614c702?w=800&h=400&fit=crop" alt="Berita Utama">
+        <h3>Judul Headline Berita Utama Hari Ini</h3>
+      </a>
+      <p>Ringkasan singkat berita utama untuk menarik perhatian pembaca agar membuka artikel lengkap.</p>
+    </div>
+
+    <div class="news">
+      <a href="artikel.html" style="text-decoration:none; color:#000;">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=400&fit=crop" alt="Berita Kedua">
+        <h3>Berita Kedua dengan Topik Menarik</h3>
+      </a>
+      <p>Deskripsi singkat berita kedua, biasanya hanya 2-3 kalimat untuk menggoda pembaca klik lebih lanjut.</p>
+    </div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h3>Berita Populer</h3>
+    <ul>
+      <li><a href="artikel.html">❖ Harga BBM Naik, Apa Dampaknya?</a></li>
+      <li><a href="artikel.html">❖ Teknologi AI Makin Canggih</a></li>
+      <li><a href="artikel.html">❖ Timnas Indonesia Raih Kemenangan</a></li>
+      <li><a href="artikel.html">❖ Tips Hidup Sehat di Era Digital</a></li>
+    </ul>
+
+    <h3>Berita Terbaru</h3>
+    <ul>
+      <li><a href="artikel.html">❖ Jalan Tol Baru Resmi Dibuka</a></li>
+      <li><a href="artikel.html">❖ Rupiah Menguat terhadap Dolar</a></li>
+      <li><a href="artikel.html">❖ Update Cuaca Hari Ini</a></li>
+    </ul>
+  </aside>
+</div>
+
+<footer>
+  &copy; 2025 KOMPAS.com - Semua Hak Dilindungi
+</footer>
+
+</body>
+</html>
